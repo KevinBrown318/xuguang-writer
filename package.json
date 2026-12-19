@@ -1,0 +1,18 @@
+{
+  "name": "xuguang-writer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "叙光 · 小说创作与写作练习",
+  "scripts": {
+    "build": "node build.cjs release",
+    "test": "node build.cjs && node test.cjs && node long.cjs"
+  },
+  "dependencies": {
+    "@fontsource/noto-serif-sc": "^5.3.2",
+    "esbuild": "^0.28.2",
+    "lucide-react": "^1.94.0",
+    "playwright": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

@@ -1,0 +1,31 @@
+# Dependencies and local settings
+node_modules/
+.env
+.env.*
+.npmrc
+*.log
+.DS_Store
+Thumbs.db
+
+# Local manuscripts, exports and library backups
+*.json
+!package.json
+!package-lock.json
+*.txt
+*.md
+!README.md
+*.markdown
+*.pdf
+*.docx
+*.zip
+backups/
+manuscripts/
+
+# Generated browser test artifacts
+/test.html
+/bundle/
+/test-results/
+/playwright-report/
+/*.png
+!/harbor.png
+!/quill.png

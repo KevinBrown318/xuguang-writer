@@ -1,0 +1,160 @@
+.pr-root {
+  container-type:inline-size;
+  padding-bottom:34px;
+  color:var(--text);
+  line-height:1.55;
+  min-width:0;
+  --pr-space:clamp(18px,2.55cqw,31px);
+}
+.pr-root button:disabled { opacity:.44; cursor:default }
+.pr-root :where(button:not(.btn)) { color:inherit }
+.pr-root button:not(:disabled):focus-visible,.pr-root summary:focus-visible { outline:2px solid var(--accent);outline-offset:2px }
+.pr-root .pr-meta,.pr-root .pr-tag,.pr-root .pr-done,.pr-root .pr-back,.pr-root .pr-compare {
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  font-size:13px;
+}
+.pr-root .pr-tag {color:var(--accent);font-weight:500}
+.pr-root .pr-meta {color:var(--muted)}
+.pr-root .pr-done {color:var(--green)}
+.pr-root .pr-actions {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pr-intro {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(276px,31%);
+  gap:clamp(25px,5cqw,66px);
+  align-items:center;
+  background:radial-gradient(ellipse at 7% -20%,var(--tint),transparent 65%),var(--panel);
+  padding:var(--pr-space);
+}
+.pr-intro-tags {display:flex;align-items:center;gap:16px;color:var(--muted);font-size:13px}
+.pr-intro-tags .pr-tag {border-right:1px solid var(--line);padding-right:16px;font-weight:600}
+.pr-intro h2,.pr-prompt h2 {font:600 clamp(25px,3cqw,32px)/1.45 var(--serif);margin:12px 0 7px;letter-spacing:.025em}
+.pr-intro-main>p,.pr-prompt p {font-size:15px;line-height:1.85;color:var(--muted);text-wrap:pretty}
+.pr-intro-main .pr-actions {margin-top:21px}
+.pr-intro-main .primary {padding-inline:19px}
+.pr-streak {border-left:1px solid var(--line);padding:8px 0 8px clamp(22px,3.4cqw,42px);color:var(--muted);font-size:13px}
+.pr-streak b {font-size:15px;color:var(--text);font-weight:500;gap:7px}
+.pr-streak b svg {color:var(--gold)}
+.pr-streak p {font-size:13px}
+.pr-streak strong {font-size:15px;color:var(--text);font-weight:500;font-variant-numeric:tabular-nums}
+.pr-days {display:flex;justify-content:space-between;gap:4px;margin:19px 0 22px;color:var(--sub)}
+.pr-days>div {display:grid;text-align:center;gap:8px;font-size:12px}
+.pr-days span+span {width:27px;height:27px;display:grid;place-items:center;border-radius:50%;background:var(--raised)}
+.pr-days i {width:4px;height:4px;background:var(--sub);opacity:.6;border-radius:50%}
+.pr-days .now {color:var(--accent)}
+.pr-days .now span+span {box-shadow:0 0 0 1px var(--accent)}
+.pr-days .now i {background:var(--accent);opacity:1}
+.pr-days .done span+span {background:var(--tint);color:var(--accent)}
+.pr-tabs {display:flex;align-items:center;gap:26px;margin:22px 0 19px;border-bottom:1px solid var(--line)}
+.pr-tabs button {display:flex;align-items:center;gap:8px;min-height:48px;font-weight:500;font-size:16px;position:relative}
+.pr-root .pr-tabs button[aria-pressed=false] {color:var(--muted)}
+.pr-tabs button:hover,.pr-root .pr-tabs button[aria-pressed=false]:hover {color:var(--text)}
+.pr-tabs span {font-variant-numeric:tabular-nums;font-size:12px;color:var(--muted);border-radius:7px;background:var(--raised);padding:1px 7px}
+.pr-tabs button[aria-pressed=true]::after {content:"";position:absolute;bottom:-1px;left:0;right:0;height:2px;background:var(--accent)}
+.pr-tabs button[aria-pressed=true] span,.pr-root .pr-filters [aria-pressed=true] {background:var(--tint);color:var(--accent)}
+.pr-filters {display:flex;flex-wrap:wrap;gap:7px;margin-bottom:19px}
+.pr-root .pr-filters button {font-size:13px;border-radius:8px;padding:6px 16px;color:var(--muted)}
+.pr-root .pr-filters button[aria-pressed=false]:hover {background:var(--raised);color:var(--text)}
+.pr-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pr-root .pr-card {text-align:left;padding:21px;display:flex;flex-direction:column;min-width:0;transition:border-color .16s,background .16s}
+.pr-card:hover {border-color:color-mix(in srgb,var(--accent) 60%,var(--line));background:color-mix(in srgb,var(--accent) 4%,var(--panel))}
+.pr-card>.between {width:100%}
+.pr-card strong {font:600 20px/1.45 var(--serif);margin:15px 0 8px}
+.pr-description {font-size:14px;line-height:1.8;color:var(--muted);margin-bottom:18px;flex:1}
+.pr-card-foot {color:var(--sub);font-size:13px}
+.pr-card-foot>svg {transition:transform .2s}
+.pr-card:hover .pr-card-foot>svg {color:var(--accent);transform:translateX(3px)}
+.pr-empty {display:grid;justify-items:center;gap:12px;text-align:center;color:var(--muted);padding:48px 20px}
+.pr-empty svg {color:var(--accent)}
+.pr-records {overflow:hidden}
+.pr-records button {display:flex;text-align:left;gap:20px;align-items:center;justify-content:space-between;width:100%;padding:20px var(--pr-space)}
+.pr-records button+button {border-top:1px solid var(--line)}
+.pr-records button>span {min-width:0}
+.pr-records button strong {display:block;margin:4px 0;font:600 18px/1.55 var(--serif)}
+.pr-records button:hover {background:var(--raised)}
+.pr-records button>svg {flex-shrink:0;color:var(--accent)}
+.pr-preview {color:var(--muted);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
+
+.pr-tools,.pr-timer,.pr-progress,.pr-submit {display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.pr-tools {margin-bottom:15px;min-height:34px}
+.pr-root .pr-back,.pr-root .pr-compare {color:var(--muted)}
+.pr-root .pr-back {font-size:14px}
+.pr-root .pr-back:hover,.pr-root .pr-compare:not(:disabled):hover {color:var(--accent)}
+.pr-timer .pr-meta {font-size:17px;font-weight:500;color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.pr-timer .btn {min-width:88px}
+.pr-workspace {display:grid;grid-template-columns:minmax(0,1fr) clamp(274px,29cqw,332px);gap:18px;align-items:start}
+.pr-workspace aside {display:grid;gap:16px;min-width:0}
+.pr-sheet {min-width:0;overflow:hidden}
+.pr-prompt {padding:var(--pr-space);padding-bottom:18px;background:linear-gradient(150deg,var(--tint),transparent 77%)}
+.pr-prompt h2 {margin-top:7px;font-size:clamp(23px,2.5cqw,29px)}
+.pr-prompt p {color:var(--text)}
+.pr-progress {position:relative;padding:6px calc(var(--pr-space) - 8px) 6px var(--pr-space);border-block:1px solid var(--line);font-size:13px;color:var(--muted)}
+.pr-progress strong {font-weight:500;color:var(--text)}
+.pr-progress .pr-meta {gap:11px}
+.pr-meter {height:2px;position:absolute;left:0;bottom:-1px;background:var(--accent);transition:width .25s}
+.pr-pages {display:grid;gap:18px;padding:var(--pr-space);padding-block:19px}
+.pr-pages>div {min-width:0}
+.pr-pages h4 {margin:0 0 10px;color:var(--accent);font-size:13px;font-weight:500}
+.pr-dual {grid-template-columns:repeat(2,minmax(0,1fr))}
+.pr-dual>div:first-child {border-right:1px solid var(--line);padding-right:15px;color:var(--muted)}
+.pr-pages textarea,.pr-pages p {font:400 17px/1.95 var(--serif);color:inherit;white-space:pre-wrap;overflow-wrap:anywhere;letter-spacing:.02em}
+.pr-root .pr-pages textarea {display:block;color:var(--text);border:0;outline:0;box-shadow:none;background:transparent;padding:0;min-height:230px;border-radius:0;caret-color:var(--accent)}
+.pr-root .pr-pages textarea::placeholder {font-size:15px;letter-spacing:0;color:var(--sub)}
+.pr-pages:not(.pr-reading) p {max-height:385px;overflow:auto;padding-right:7px}
+.pr-submit {border-top:1px solid var(--line);padding:15px var(--pr-space)}
+.pr-submit>span {color:var(--muted);font-size:13px}
+.pr-tip {padding:21px}
+.pr-tip h3 {display:flex;gap:9px;align-items:center;font-size:16px;font-weight:600;margin-bottom:12px}
+.pr-tip h3 svg {color:var(--accent)}
+.pr-tip h3 small {margin-left:auto;font-size:13px;color:var(--muted);font-weight:400}
+.pr-tip p {line-height:1.85;color:var(--muted);font-size:14px}
+.pr-tip details {border-top:1px solid var(--line);margin-top:16px;padding-top:15px}
+.pr-tip summary {display:flex;align-items:center;gap:8px;color:var(--accent);cursor:pointer;list-style:none;font-size:14px}
+.pr-tip summary::-webkit-details-marker {display:none}
+.pr-tip summary svg:last-child {margin-left:auto}
+.pr-tip details[open] summary svg:last-child {transform:rotate(180deg)}
+.pr-tip blockquote {margin:14px 0 13px;border-left:2px solid var(--accent);padding-left:13px;font:400 15px/1.9 var(--serif);white-space:pre-wrap}
+.pr-checks label {display:flex;align-items:flex-start;gap:10px;cursor:pointer;line-height:1.75;color:var(--muted);font-size:14px}
+.pr-checks label+label {margin-top:10px}
+.pr-root .pr-checks input[type=checkbox] {width:16px;height:16px;min-width:16px;margin:4px 0 0;accent-color:var(--accent);cursor:pointer}
+.pr-checks label:has(input:disabled),.pr-root .pr-checks input:disabled {cursor:default}
+.pr-checks input:checked+span {color:var(--text)}
+.pr-root .pr-tip textarea {margin-top:18px;font-size:14px;line-height:1.7;display:block}
+.pr-reflection {margin-top:14px;border-top:1px solid var(--line);padding-top:14px;overflow-wrap:anywhere;white-space:pre-wrap}
+@container (max-width:870px) {
+  .pr-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pr-workspace {grid-template-columns:minmax(0,1fr)}
+  .pr-workspace aside {grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+}
+@container (max-width:670px) {
+  .pr-intro {grid-template-columns:1fr;gap:20px}
+  .pr-streak {border:0;padding:17px 0 0;border-top:1px solid var(--line)}
+  .pr-days {margin:11px 0}
+  .pr-days>div {gap:5px}
+  .pr-tabs {gap:19px;margin-block:15px}
+  .pr-tabs button {font-size:14px;gap:5px}
+  .pr-filters {gap:5px;margin-bottom:15px}
+  .pr-root .pr-filters button {padding:6px 10px}
+  .pr-root .pr-card {padding:17px}
+  .pr-workspace aside,.pr-dual {grid-template-columns:minmax(0,1fr)}
+  .pr-dual>div:first-child {border:0;border-bottom:1px solid var(--line);padding:0 0 16px}
+  .pr-pages:not(.pr-reading) p {max-height:170px}
+}
+@container (max-width:525px) {
+  .pr-grid {grid-template-columns:minmax(0,1fr);gap:13px}
+  .pr-card strong {font-size:19px;margin:9px 0 6px}
+  .pr-description {margin-bottom:12px}
+  .pr-intro-main .pr-actions {margin-top:16px}
+  .pr-submit>span {display:none}
+  .pr-submit .btn {font-size:13px;padding-inline:10px}
+  .pr-submit .pr-actions,.pr-submit {justify-content:flex-end;gap:7px}
+  .pr-pages textarea,.pr-pages p {font-size:16px}
+  .pr-root .pr-pages textarea {height:264px}
+  .pr-intro-main>p,.pr-prompt p {font-size:14px}
+  .pr-root .pr-timer,.pr-root .pr-progress .pr-actions {gap:6px}
+  .pr-timer .pr-meta {font-size:15px}
+  .pr-timer .btn {font-size:12px;padding-inline:7px;min-width:64px}
+  .pr-tabs {gap:15px}
+  .pr-tabs span {padding:1px 5px}
+}

@@ -1,0 +1,25 @@
+.page-reader{padding-top:0}
+.read-through{max-width:860px;margin:auto}
+.read-tools{position:sticky;z-index:3;top:0;padding:13px 0;background:var(--bg);border-bottom:1px solid var(--line);color:var(--muted)}
+.read-tools select{flex:1;max-width:280px;padding-block:7px}.read-tools label{display:flex;gap:6px;align-items:center}
+.read-through article{padding:36px clamp(3px,4vw,70px) 90px;overflow-wrap:anywhere}
+.read-through header{text-align:center;margin:25px 0 58px}
+.read-through h1{font:700 36px/1.5 var(--serif);letter-spacing:.12em}.read-through header p{margin:15px 0}.read-through header div{color:var(--sub);font:13px var(--sans);margin-top:10px}
+.read-through section{scroll-margin-top:90px;position:relative;margin-bottom:36px}.read-through h2{text-align:center;font:700 24px var(--serif);margin:48px 0 30px}.read-through h3{font:700 19px var(--serif);margin:28px 0 19px}
+.read-divider{text-align:center;color:var(--sub);font-size:10px;margin:25px 0}
+.read-prose{font:18px/2.05 var(--reading);white-space:pre-wrap;letter-spacing:.03em}
+.read-jump{position:relative;margin-top:14px;opacity:.72}.read-jump:hover{opacity:1}
+@media(max-width:650px){.read-tools{font-size:12px;gap:7px}.read-tools .btn span{display:none}.read-tools label{gap:0}.read-tools select{padding-inline:3px}.read-prose{font-size:17px}.read-through h1{font-size:29px}}
+@media print{
+ .sidebar,.topbar,.warning,.toast,.read-tools,.read-through button,.read-through header div,.dlgshade{display:none!important}
+ .workspace{margin:0!important}.page-reader,.read-through,.read-through article{max-width:none!important;padding:0}
+ html,body,.read-through{color:black!important;background:white!important;color-scheme:light}
+ .read-through h1{font-size:28pt}.read-through h2{font-size:17pt}.read-through h3{font-size:14pt}
+ .read-through header,.read-through h2,.read-through h3,.read-divider{break-after:avoid}
+ .read-through section{margin-bottom:0}
+ .read-prose{font-size:12pt;line-height:1.8;orphans:2;widows:2}
+ @page{size:A4;margin:22mm 21mm}
+}
+
+@media(max-width:415px){.topbar:has(.read-mode) .topright .btn .hideword{display:none}.topbar:has(.read-mode) .topright{gap:0}.topbar:has(.read-mode){gap:2px}.topbar:has(.read-mode) .topright .btn{padding-inline:8px}}
+@media(max-width:355px){.topbar:has(.read-mode) .topright>.icon-btn:not(.read-mode){display:none}}

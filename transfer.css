@@ -1,0 +1,36 @@
+.tr-box{display:flex;flex-direction:column;align-items:stretch;gap:16px;min-width:0}
+.tr-meta,.tr-actions,.tr-hints p,.tr-warning,.tr-split{display:flex;align-items:center;gap:9px}
+.tr-meta{min-width:0;color:var(--muted)}
+.tr-meta b,.tr-upload b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;font-weight:500;color:var(--text)}
+.tr-meta span,.tr-split span{margin-left:auto;white-space:nowrap;color:var(--muted);font-size:12px}
+.tr-options,.tr-hints,.tr-name{display:grid;gap:10px}
+.tr-options button{display:flex;align-items:center;text-align:left;gap:14px;border-radius:12px;padding:14px;border:1px solid var(--line);color:var(--muted)}
+.tr-options button:hover,.tr-upload:hover{border-color:var(--accent)}
+.tr-options button[aria-pressed=true],.tr-upload.tr-over{border-color:var(--accent);background:var(--tint);color:var(--accent)}
+.tr-options button>span{flex:1}
+.tr-options strong{font-size:14px;font-weight:550;display:block;margin-bottom:4px;color:var(--text)}
+.tr-options small{font-size:11px;font-weight:400;color:var(--muted);margin-left:3px}
+.tr-hint,.tr-hints,.tr-warning,.tr-options button>span>span,.tr-upload span,.tr-error{font-size:13px;color:var(--muted);line-height:1.65}
+.tr-hints p,.tr-warning{align-items:flex-start}
+.tr-hints svg,.tr-warning svg{margin-top:3px}
+.tr-warning{color:var(--gold)}
+.tr-error{color:var(--red)}
+.tr-actions{margin-top:3px;justify-content:flex-end}
+.tr-upload{color:var(--accent);display:flex;align-items:center;flex-direction:column;justify-content:center;gap:8px;padding:29px 14px;border:1px dashed color-mix(in srgb,var(--accent) 55%,transparent);background:var(--tint);border-radius:12px}
+.tr-upload>*{pointer-events:none}
+.tr-upload.tr-filled{flex-direction:row;justify-content:flex-start;padding-block:13px}
+.tr-filled span{margin-left:auto;white-space:nowrap;color:var(--accent)}
+.tr-name{font-size:13px}
+.tr-name input{font-size:14px}
+.tr-split{cursor:pointer;font-size:13px;gap:7px;flex-wrap:wrap}
+.tr-split input{margin:0}
+.tr-preview{background:var(--bg);border-radius:10px;display:grid;gap:5px;grid-template-columns:minmax(0,1fr);padding:13px 15px;max-height:165px;overflow:auto;word-break:break-word}
+.tr-preview strong,.tr-preview p{font-size:13px;line-height:1.7;white-space:pre-wrap}
+.tr-preview strong{font-weight:550}
+.tr-preview p{color:var(--muted)}
+.tr-box>.link{align-self:flex-start}
+@media(max-width:420px){
+  .tr-options button{gap:10px;padding:12px}
+  .tr-box{gap:13px}
+  .tr-actions .btn{font-size:13px}
+}

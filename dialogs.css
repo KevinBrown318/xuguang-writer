@@ -1,0 +1,12 @@
+.dlgshade{position:fixed;inset:0;background:#0707129c;backdrop-filter:blur(6px);z-index:90;display:grid;place-items:center;padding:15px}
+.dlgshade.front{z-index:110}.dialog{width:min(510px,calc(100vw - 30px));padding:22px 24px 24px;box-shadow:var(--shadow);max-height:92dvh;overflow:auto;outline:0}.dialog.wide{width:min(620px,calc(100vw - 30px))}
+.dlghead{margin-bottom:20px}.dlghead h2{font-size:19px;overflow-wrap:anywhere}.dlghead .icon-btn{margin-right:-6px}
+.dlgfooter{margin-top:22px}.bookform{display:flex;flex-direction:column;gap:18px}.bookform label{display:grid;gap:7px;flex:1;min-width:0}.bookform .dlgfooter{margin-top:5px}.hintbox{padding:12px 14px;font-size:13px;line-height:1.8;border-radius:10px;background:var(--tint);color:var(--muted)}
+.coverlist{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:10px 3px 0}.coverlist button{isolation:isolate;position:relative;border-radius:7px;color:white;display:grid;place-items:center;height:54px;overflow:hidden}.coverlist button.picked{outline:2px solid var(--accent);outline-offset:3px}.coverlist button:before{content:"";position:absolute;inset:0;z-index:-1;background:var(--harbor) 82% center/cover}.coverlist button svg{background:#100e27b0;border-radius:50%;padding:2px}
+.switchlist{display:grid;gap:8px}.switchlist button{display:flex;align-items:center;gap:15px;width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 15px;text-align:left;overflow-wrap:anywhere}.switchlist button>div{flex:1}.switchlist button svg{color:var(--accent)}.switchlist small{display:block;margin-top:4px;color:var(--muted)}
+.switchlist button:hover,.guide button:hover{background:var(--tint)}
+.guide{display:grid;gap:12px}.guide button{text-align:left;border:1px solid var(--line);border-radius:10px;padding:13px 15px}.guide button p{margin-top:5px;color:var(--muted);line-height:1.8;font-size:13px}.guide svg{color:var(--accent)}
+.toast{position:fixed;z-index:200;bottom:35px;left:50%;transform:translateX(-50%);max-width:90%;color:var(--text);background:var(--raised);box-shadow:var(--shadow);border:1px solid var(--line);border-radius:10px;padding:12px 20px;white-space:pre-wrap;overflow-wrap:anywhere;pointer-events:none}
+.warning{display:flex;gap:12px;align-items:center;justify-content:center;background:var(--raised);padding:8px 15px;color:var(--red)}
+@media(max-width:550px){.dialog{padding:17px}.bookform{font-size:13px}.bookform .btn{padding-inline:8px}.bookform .row{gap:6px}.toast{width:max-content}}
+

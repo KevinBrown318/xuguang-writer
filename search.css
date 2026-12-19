@@ -1,0 +1,35 @@
+.qs-search {min-width:0;}
+.qs-input {position:relative; display:flex; align-items:center;}
+.qs-input>svg {position:absolute; left:14px; color:var(--muted); pointer-events:none;}
+.qs-input .icon-btn {position:absolute; right:5px;}
+.qs-search .qs-input input {padding:12px 39px 12px 43px; font-size:15px; border-radius:11px;}
+.qs-caption,.qs-kinds {display:flex; gap:4px; min-height:28px; margin:13px 0 7px; align-items:center; color:var(--muted); font-size:12px; overflow-x:auto;}
+.qs-caption {padding:0 4px;}
+.qs-kinds button {flex-shrink:0; padding:5px 11px; line-height:1.4; border-radius:7px;}
+.qs-kinds button[aria-pressed=true] {background:var(--tint); color:var(--accent);}
+.qs-list {overflow-y:auto; max-height:clamp(125px,calc(86dvh - 274px),395px); overscroll-behavior:contain;}
+.qs-option {width:100%; display:flex; align-items:center; text-align:left; gap:12px; padding:11px 12px; border-radius:10px; min-width:0; line-height:1.55;}
+.qs-option svg {color:var(--muted);}
+.qs-option>svg:last-child {visibility:hidden;}
+.qs-option:hover,.qs-kinds button:hover {background:var(--raised);}
+.qs-option[aria-selected=true] {background:var(--tint);}
+.qs-option[aria-selected=true] svg {color:var(--accent);visibility:visible;}
+.qs-label {flex:1; min-width:0; display:grid; gap:3px;}
+.qs-label>span {overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+.qs-label mark {font-weight:600; color:var(--accent); background:transparent; text-decoration:underline; text-underline-offset:2px;}
+.qs-line,.qs-tag,.qs-footer,.qs-empty {font-size:12px; color:var(--muted);}
+.qs-tag {flex-shrink:0;}
+.qs-empty {padding:36px 12px; text-align:center; line-height:1.9; font-size:14px;}
+.qs-footer {display:flex; align-items:center; gap:9px; padding-top:13px; margin-top:11px; border-top:1px solid var(--line); font-variant-numeric:tabular-nums;}
+.qs-help,.qs-paging {display:inline-flex; gap:5px; align-items:center;}
+.qs-help kbd {padding:1px 5px; line-height:1.5;}
+.qs-count {margin-left:auto;}
+.qs-paging .icon-btn {width:24px; height:24px;}
+@media(max-width:540px) {
+  .qs-option {gap:9px; padding:10px 7px;}
+  .qs-option>svg:last-child,.qs-help {display:none;}
+  .qs-footer:has(.qs-help:only-child) {display:none;}
+  .qs-count {margin-right:auto; margin-left:0;}
+  .qs-kinds {flex-wrap:wrap; gap:3px;}
+  .qs-kinds button {padding-inline:8px;}
+}
